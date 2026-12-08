@@ -220,7 +220,7 @@ export function Contact() {
                   aria-hidden="true"
                   autoComplete="off"
                   className="absolute -left-[9999px] h-px w-px opacity-0"
-                  name="website"
+                  name="fg_trap_x7"
                   onChange={(e) => setHoneypot(e.target.value)}
                   tabIndex={-1}
                   type="text"
